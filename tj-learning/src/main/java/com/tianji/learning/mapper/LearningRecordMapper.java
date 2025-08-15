@@ -1,0 +1,21 @@
+package com.tianji.learning.mapper;
+
+import com.tianji.api.dto.IdAndNumDTO;
+import com.tianji.learning.domain.po.LearningRecord;
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+
+import java.time.LocalDateTime;
+import java.util.List;
+
+/**
+ * <p>
+ * 学习记录表 Mapper 接口
+ * </p>
+ *
+ * @author author
+ * @since 2025-03-10
+ */
+public interface LearningRecordMapper extends BaseMapper<LearningRecord> {
+
+    List<IdAndNumDTO> countLearnedSections(Long userId, LocalDateTime weekBeginTime, LocalDateTime weekEndTime);
+}
